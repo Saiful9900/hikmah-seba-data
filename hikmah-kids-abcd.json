@@ -1,0 +1,266 @@
+{
+  "title": "🅰️ ইসলামিক ABCD ও ইংরেজি শিক্ষা (A to Z)",
+  "author": "হিকমাহ শিশু পাঠশালা",
+  "abcd": [
+    {
+      "ch": "A",
+      "main": "ALLAH (আল্লাহ্)",
+      "words": "ALLAH (আল্লাহ্), Adhan (আযান), Amanah (আমানত), Akhlaq (আখলাক), Apple (আপেল), Ant (পিঁপড়া)",
+      "rhyme": "Allah is One and Almighty (আল্লাহ এক ও সর্বশক্তিমান)",
+      "ico": "🕌",
+      "img": "",
+      "col": "#065f46",
+      "details": "[green]**🕌 A-তে ALLAH (আল্লাহ্) ও Adhan (আযান):**[/green]\n১. **ALLAH (আল্লাহ্):** আমাদের একমাত্র সৃষ্টিকর্তা ও রব।\n২. **Adhan (আযান):** নামাজের আহ্বানের পবিত্র শব্দ।\n৩. **Amanah (আমানত):** অন্যের গচ্ছিত সম্পদ ও কথা রক্ষা করা।\n৪. **Akhlaq (আখলাক):** উত্তম চরিত্র ও সুন্দর ব্যবহার।\n৫. **Ant (পিঁপড়া):** কুরআনে সূরা নামল-এ পিঁপড়ার কথা বলা হয়েছে।\n[conv]Teacher|Who created everything?|সবকিছু কে সৃষ্টি করেছেন?|green[/conv]\n[conv]Student|Allah created everything.|আল্লাহ সবকিছু সৃষ্টি করেছেন।|blue[/conv]"
+    },
+    {
+      "ch": "B",
+      "main": "Bismillah (বিসমিল্লাহ)",
+      "words": "Bismillah (বিসমিল্লাহ), Baitullah (বায়তুল্লাহ), Blessing (বরকত), Book (বই), Bird (পাখি), Bread (রুটি)",
+      "rhyme": "Begin every good work with Bismillah",
+      "ico": "🕋",
+      "img": "",
+      "col": "#b45309",
+      "details": "[amber]**🕋 B-তে Bismillah ও Baitullah:**[/amber]\n১. **Bismillah:** যেকোনো ভালো কাজ শুরু করার আগে বিসমিল্লাহির রাহমানির রাহিম বলবে।\n২. **Baitullah:** মক্কার পবিত্র কাবা শরীফকে আল্লাহর ঘর বা বায়তুল্লাহ বলে।\n৩. **Book (বই):** নিয়মিত ভালো ও দ্বীনি বই পড়বে।\n[qa]কাজ শুরুর আগে কী বলতে হয়?|বিসমিল্লাহির রাহমানির রাহিম।[/qa]"
+    },
+    {
+      "ch": "C",
+      "main": "Cleanliness (পরিচ্ছন্নতা)",
+      "words": "Cleanliness (পরিচ্ছন্নতা), Charity (সদকা/দান), Camel (উট), Cat (বিড়াল), Clock (ঘড়ি), Cloud (মেঘ)",
+      "rhyme": "Cleanliness is half of faith (পরিচ্ছন্নতা ঈমানের অঙ্গ)",
+      "ico": "💧",
+      "img": "",
+      "col": "#0284c7",
+      "details": "[blue]**💧 C-তে Cleanliness ও Charity:**[/blue]\n১. **Cleanliness (পরিচ্ছন্নতা):** শরীর, পোশাক ও ঘরবাড়ি পরিষ্কার রাখা ঈমানের অংশ।\n২. **Charity (সদকা/দান):** হাসিমুখে কথা বলাও একটি সদকা।\n৩. **Camel (উট):** মরুভূমির উপকারী বাহন।\n[blue]**📜 হাদিস:**[/blue] পবিত্রতা ঈমানের অর্ধেক। (সহীহ মুসলিম, হাদীস নং: ২২৩)"
+    },
+    {
+      "ch": "D",
+      "main": "Dua (দোয়া)",
+      "words": "Dua (দোয়া), Date (খেজুর), Deen (দ্বীন), Duck (হাঁস), Door (দরজা), Day (দিন)",
+      "rhyme": "Dua is the weapon of a believer (দোয়া মুমিনের হাতিয়ার)",
+      "ico": "🤲",
+      "img": "",
+      "col": "#1d4ed8",
+      "details": "[blue]**🤲 D-তে Dua, Date ও Deen:**[/blue]\n১. **Dua (দোয়া):** আমরা সব প্রয়োজনে একমাত্র আল্লাহর কাছে দোয়া করব।\n২. **Date (খেজুর):** খেজুর সুন্নাহ ও অত্যন্ত পুষ্টিকর ফল।\n৩. **Deen (দ্বীন):** ইসলাম একটি পূর্ণাঙ্গ জীবনবিধান।\n[conv]Mother|Did you make Dua today?|তুমি কি আজ দোয়া করেছ?|blue[/conv]"
+    },
+    {
+      "ch": "E",
+      "main": "Eid (ঈদ)",
+      "words": "Eid (ঈদ), Earth (পৃথিবী), Egg (ডিম), Eye (চোখ), Ear (কান), Elephant (হাতি)",
+      "rhyme": "Eid brings joy after Ramadan (রমজানের পর ঈদ আনন্দ আনে)",
+      "ico": "🌙",
+      "img": "",
+      "col": "#7c3aed",
+      "details": "[purple]**🌙 E-তে Eid ও Earth:**[/purple]\n১. **Eid (ঈদ):** মুসলিমদের দুটি প্রধান আনন্দের দিন—ঈদুল ফিতর ও ঈদুল আযহা।\n২. **Earth (পৃথিবী):** আল্লাহ তাআলা পৃথিবীকে আমাদের বসবাসের উপযোগী করে সৃষ্টি করেছেন।\n৩. **Eye & Ear:** চোখ ও কান আল্লাহর দেওয়া অমূল্য নেয়ামত।"
+    },
+    {
+      "ch": "F",
+      "main": "Fajr (ফজর)",
+      "words": "Fajr (ফজর), Fasting (রোজা), Family (পরিবার), Flower (ফুল), Fish (মাছ), Fruit (ফল)",
+      "rhyme": "Fajr prayer brings barakah in the morning",
+      "ico": "🌅",
+      "img": "",
+      "col": "#db2777",
+      "details": "[pink]**🌅 F-তে Fajr ও Fasting:**[/pink]\n১. **Fajr (ফজর):** দিনের প্রথম ফরজ নামাজ; ফজরে উঠলে শরীর ও মন সতেজ থাকে।\n২. **Fasting (রোজা):** রমজানের রোজা তাকওয়া অর্জনের মাধ্যম।\n৩. **Family (পরিবার):** মা-বাবা, ভাই-বোন মিলে সুন্দর ইসলামিক পরিবার।"
+    },
+    {
+      "ch": "G",
+      "main": "Gratitude (শুকরিয়া)",
+      "words": "Gratitude (শুকরিয়া), Good (ভালো), Goat (ছাগল), Garden (বাগান), Glass (গ্লাস), Grass (ঘাস)",
+      "rhyme": "Say Alhamdulillah in gratitude to Allah",
+      "ico": "💚",
+      "img": "",
+      "col": "#16a34a",
+      "details": "[green]**💚 G-তে Gratitude (শুকরিয়া):**[/green]\n১. **Gratitude:** আল্লাহর প্রতিটি নেয়ামতের জন্য 'আলহামদুলিল্লাহ' বলে শুকরিয়া আদায় করা।\n২. **Good (ভালো):** ভালো কথা ও ভালো কাজ সাদকা।\n[qa]নেয়ামত পেলে কী বলতে হয়?|আলহামদুলিল্লাহ (সকল প্রশংসা আল্লাহর জন্য)।[/qa]"
+    },
+    {
+      "ch": "H",
+      "main": "Hadith (হাদিস)",
+      "words": "Hadith (হাদিস), Hajj (হজ), Halal (হালাল), Honey (মধু), Heart (হৃদয়), Hand (হাত)",
+      "rhyme": "Follow Quran and Hadith for a peaceful life",
+      "ico": "📜",
+      "img": "",
+      "col": "#ea580c",
+      "details": "[amber]**📜 H-তে Hadith, Hajj ও Halal:**[/amber]\n১. **Hadith (হাদিস):** প্রিয় নবী (সা.)-এর পবিত্র বাণী ও আদর্শ।\n২. **Hajj (হজ):** সামর্থ্যবান মুসলিমের জন্য মক্কায় হজ পালন ফরজ।\n৩. **Halal & Honey:** হালাল খাবার খাবে; মধুতে মানুষের জন্য আরোগ্য রয়েছে।"
+    },
+    {
+      "ch": "I",
+      "main": "Islam (ইসলাম)",
+      "words": "Islam (ইসলাম), Iman (ঈমান), Imam (ইমাম), Iftar (ইফতার), Ilm (ইলম), Ink (কালি)",
+      "rhyme": "Islam is the religion of peace and mercy",
+      "ico": "📖",
+      "img": "",
+      "col": "#065f46",
+      "details": "[green]**📖 I-তে Islam, Iman ও Ilm:**[/green]\n১. **Islam (ইসলাম):** শান্তি ও আল্লাহর আনুগত্যের পথ।\n২. **Iman (ঈমান):** আল্লাহর প্রতি দৃঢ় বিশ্বাস।\n৩. **Ilm (ইলম):** সত্য ও কল্যাণকর জ্ঞান অর্জন করা।"
+    },
+    {
+      "ch": "J",
+      "main": "Jannah (জান্নাত)",
+      "words": "Jannah (জান্নাত), Jumuah (জুমা), Justice (ইনসাফ), Joy (আনন্দ), Jug (জগ), Juice (রস)",
+      "rhyme": "Good deeds lead us towards Jannah",
+      "ico": "🌿",
+      "img": "",
+      "col": "#15803d",
+      "details": "[green]**🌿 J-তে Jannah, Jumuah ও Justice:**[/green]\n১. **Jannah (জান্নাত):** নেককার মুমিনদের চিরসুখের আবাস।\n২. **Jumuah (জুমা):** শুক্রবার মুসলিমদের সাপ্তাহিক ঈদের দিন।\n৩. **Justice (ইনসাফ):** সবার সাথে ন্যায়বিচার করবে।"
+    },
+    {
+      "ch": "K",
+      "main": "Kaaba (কাবা)",
+      "words": "Kaaba (কাবা), Kalimah (কালিমা), Kindness (দয়া), Knowledge (জ্ঞান), Key (চাবি), Kite (ঘুড়ি)",
+      "rhyme": "Muslims face the Kaaba when they pray",
+      "ico": "🕋",
+      "img": "",
+      "col": "#b45309",
+      "details": "[amber]**🕋 K-তে Kaaba, Kalimah ও Kindness:**[/amber]\n১. **Kaaba (কাবা):** মক্কায় অবস্থিত মুসলিমদের কিবলা।\n২. **Kindness (দয়া):** মানুষ ও প্রাণীর প্রতি দয়া দেখালে আল্লাহ দয়া করেন।\n৩. **Knowledge (জ্ঞান):** জ্ঞানার্জন মানুষকে আলোকিত করে।"
+    },
+    {
+      "ch": "L",
+      "main": "Light (নূর/আলো)",
+      "words": "Light (আলো), Love (ভালোবাসা), Leaf (পাতা), Lamb (ভেড়ার বাচ্চা), Lamp (প্রদীপ), Lemon (লেবু)",
+      "rhyme": "The Quran is a guiding Light for mankind",
+      "ico": "💡",
+      "img": "",
+      "col": "#0284c7",
+      "details": "[blue]**💡 L-তে Light ও Love:**[/blue]\n১. **Light (নূর):** কুরআন ও ঈমান হলো হৃদয়ের আলো।\n২. **Love (ভালোবাসা):** আল্লাহ ও তাঁর রাসূল (সা.)-কে সবচেয়ে বেশি ভালোবাসবে এবং মা-বাবাকে সম্মান করবে।"
+    },
+    {
+      "ch": "M",
+      "main": "Masjid (মসজিদ)",
+      "words": "Masjid (মসজিদ), Makkah (মক্কা), Madinah (মদিনা), Mother (মা), Milk (দুধ), Moon (চাঁদ)",
+      "rhyme": "Masjid is the beloved house of worship",
+      "ico": "🕌",
+      "img": "",
+      "col": "#065f46",
+      "details": "[green]**🕌 M-তে Masjid, Makkah ও Mother:**[/green]\n১. **Masjid (মসজিদ):** নামাজ ও ইবাদতের পবিত্র ঘর।\n২. **Makkah & Madinah:** ইসলামের দুটি সবচেয়ে পবিত্র শহর।\n৩. **Mother (মা):** মায়ের প্রতি সদাচরণ করা জান্নাত লাভের বড় উপায়।"
+    },
+    {
+      "ch": "N",
+      "main": "Namaz (নামাজ)",
+      "words": "Namaz (নামাজ), Nabi (নবী), Niyyah (নিয়ত), Neighbour (প্রতিবেশী), Nest (পাখির বাসা), Night (রাত)",
+      "rhyme": "Namaz five times a day keeps us pure",
+      "ico": "🤲",
+      "img": "",
+      "col": "#1d4ed8",
+      "details": "[blue]**🤲 N-তে Namaz, Niyyah ও Neighbour:**[/blue]\n১. **Namaz (নামাজ):** দিনে পাঁচ ওয়াক্ত ফরজ ইবাদত।\n২. **Niyyah (নিয়ত):** প্রতিটি কাজ বিশুদ্ধ নিয়তে করা।\n৩. **Neighbour (প্রতিবেশী):** প্রতিবেশীর সাথে ভালো ব্যবহার করবে এবং কষ্ট দেবে না।"
+    },
+    {
+      "ch": "O",
+      "main": "Olive (যায়তুন)",
+      "words": "Olive (যায়তুন), Obedience (আনুগত্য), Orange (কমলা), Ocean (সাগর), Owl (পেঁচা), Oil (তেল)",
+      "rhyme": "Olive is a blessed fruit mentioned in Quran",
+      "ico": "🫒",
+      "img": "",
+      "col": "#0f766e",
+      "details": "[teal]**🫒 O-তে Olive ও Obedience:**[/teal]\n১. **Olive (যায়তুন):** পবিত্র কুরআনে বর্ণিত বরকতময় ফল ও তেল।\n২. **Obedience (আনুগত্য):** আল্লাহ, রাসূল (সা.) এবং বৈধ বিষয়ে মা-বাবার আনুগত্য করা।"
+    },
+    {
+      "ch": "P",
+      "main": "Prayer (সালাত/দোয়া)",
+      "words": "Prayer (সালাত), Patience (ধৈর্য), Peace (শান্তি), Parents (মা-বাবা), Pomegranate (ডালিম), Pen (কলম)",
+      "rhyme": "Patience and Prayer bring peace to heart",
+      "ico": "🌿",
+      "img": "",
+      "col": "#15803d",
+      "details": "[green]**🌿 P-তে Prayer, Patience ও Parents:**[/green]\n১. **Patience (ধৈর্য):** বিপদে ধৈর্য ধারণ করলে আল্লাহ সাহায্য করেন। (সূরা বাকারাহ, ২:১৫৩)\n২. **Parents (মা-বাবা):** মা-বাবার জন্য দোয়া: রব্বির হামহুমা কামা রব্বায়ানি সাগীরা।"
+    },
+    {
+      "ch": "Q",
+      "main": "QURAN (কুরআন)",
+      "words": "QURAN (কুরআন), Qiblah (কিবলা), Quiet (নীরব), Queen (রানী), Question (প্রশ্ন), Quill (কলম)",
+      "rhyme": "Read the Holy Quran daily with love",
+      "ico": "📖",
+      "img": "",
+      "col": "#065f46",
+      "details": "[green]**📖 Q-তে QURAN ও Qiblah:**[/green]\n১. **QURAN (কুরআন):** আল্লাহর কালাম; প্রতিটি অক্ষর তিলাওয়াতে ১০ নেকি পাওয়া যায়।\n২. **Qiblah (কিবলা):** নামাজের সময় আমরা কিবলামুখী (কাবার দিকে) হয়ে দাঁড়াই।"
+    },
+    {
+      "ch": "R",
+      "main": "Ramadan (রমজান)",
+      "words": "Ramadan (রমজান), Rasool (রাসূল), Rahmah (রহমত), Respect (সম্মান), Rose (গোলাপ), Rain (বৃষ্টি)",
+      "rhyme": "Ramadan is the holy month of fasting and Quran",
+      "ico": "🌙",
+      "img": "",
+      "col": "#be123c",
+      "details": "[red]**🌙 R-তে Ramadan, Rasool ও Respect:**[/red]\n১. **Ramadan (রমজান):** কুরআন নাযিলের ও সিয়াম সাধনার পবিত্র মাস।\n২. **Respect (সম্মান):** শিক্ষক ও বড়দের সম্মান করবে এবং ছোটদের স্নেহ করবে।"
+    },
+    {
+      "ch": "S",
+      "main": "Salam (সালাম)",
+      "words": "Salam (সালাম), Salah (সালাত), Sunnah (সুন্নাহ), Sabr (সবর), Star (তারা), Sun (সূর্য)",
+      "rhyme": "Spread Salam and peace everywhere",
+      "ico": "🤝",
+      "img": "",
+      "col": "#059669",
+      "details": "[green]**🤝 S-তে Salam, Salah ও Sunnah:**[/green]\n১. **Salam (সালাম):** দেখা হলে বলবে 'আসসালামু আলাইকুম' (আপনার ওপর শান্তি বর্ষিত হোক)।\n২. **Sunnah (সুন্নাহ):** প্রিয় নবী (সা.)-এর সুন্দর জীবনাদর্শ।\n[conv]Ali|Assalamu Alaikum, brother!|আসসালামু আলাইকুম, ভাই!|green[/conv]\n[conv]Omar|Wa Alaikumus Salam!|ওয়া আলাইকুমুস সালাম!|blue[/conv]"
+    },
+    {
+      "ch": "T",
+      "main": "Tawbah (তওবা)",
+      "words": "Tawbah (তওবা), Taqwa (তাকওয়া), Truth (সত্য), Teacher (শিক্ষক), Tree (গাছ), Time (সময়)",
+      "rhyme": "Always speak the Truth and value your Time",
+      "ico": "🌳",
+      "img": "",
+      "col": "#15803d",
+      "details": "[green]**🌳 T-তে Tawbah, Truth ও Tree:**[/green]\n১. **Truth (সত্য):** সত্য মুক্তি দেয়, মিথ্যা ধ্বংস ডেকে আনে।\n২. **Tree (গাছ):** উপকারী গাছ লাগানো সাদকায়ে জারিয়া।"
+    },
+    {
+      "ch": "U",
+      "main": "Ummah (উম্মাহ)",
+      "words": "Ummah (উম্মাহ), Umrah (উমরাহ), Unity (ঐক্য), Umbrella (ছাতা), Useful (উপকারী), Up (উপরে)",
+      "rhyme": "Unity makes the Muslim Ummah strong",
+      "ico": "🌍",
+      "img": "",
+      "col": "#1d4ed8",
+      "details": "[blue]**🌍 U-তে Ummah ও Unity:**[/blue]\n১. **Ummah (উম্মাহ):** বিশ্বব্যাপী মুসলিম ভ্রাতৃত্ব।\n২. **Useful (উপকারী):** মানুষের উপকার হয় এমন ভালো কাজ করবে।"
+    },
+    {
+      "ch": "V",
+      "main": "Virtue (সৎগুণ)",
+      "words": "Virtue (সৎগুণ), Visit (সাক্ষাৎ), Value (মূল্য), Vegetable (সবজি), Village (গ্রাম), Voice (কণ্ঠস্বর)",
+      "rhyme": "Visit sick neighbours and speak with a soft Voice",
+      "ico": "🌿",
+      "img": "",
+      "col": "#7c3aed",
+      "details": "[purple]**🌿 V-তে Virtue ও Visit:**[/purple]\n১. **Visit (সাক্ষাৎ):** অসুস্থ ব্যক্তি ও আত্মীয়-স্বজনের খোঁজখবর নেওয়া সুন্নাহ।\n২. **Voice (কণ্ঠস্বর):** বড়দের ও মা-বাবার সামনে নিচু ও ভদ্র কণ্ঠে কথা বলবে।"
+    },
+    {
+      "ch": "W",
+      "main": "Wudu (অজু)",
+      "words": "Wudu (অজু), Water (পানি), Wisdom (প্রজ্ঞা), Welcome (স্বাগতম), Window (জানালা), World (পৃথিবী)",
+      "rhyme": "Make Wudu nicely and do not waste Water",
+      "ico": "💧",
+      "img": "",
+      "col": "#0284c7",
+      "details": "[blue]**💧 W-তে Wudu ও Water:**[/blue]\n১. **Wudu (অজু):** অজু করার পর 'আশহাদু আল্লা ইলাহা ইল্লাল্লাহ...' পড়া সুন্নাহ।\n২. **Water (পানি):** পানি অপচয় করবে না; বসে তিন নিশ্বাসে পানি পান করবে।"
+    },
+    {
+      "ch": "X",
+      "main": "X-ray (এক্স-রে)",
+      "words": "X-ray (এক্স-রে), Xylophone (বাদ্যযন্ত্র), Xenon (জেনন গ্যাস), Xylem (উদ্ভিদ নালিকা), Xerox (অনুলিপি)",
+      "rhyme": "Learn science and thank Allah for wisdom",
+      "ico": "🔬",
+      "img": "",
+      "col": "#4f46e5",
+      "details": "[purple]**🔬 X-তে X-ray ও বিজ্ঞান শব্দ:**[/purple]\nবিজ্ঞান ও চিকিৎসাশাস্ত্রের এসব ইংরেজি শব্দ শিখে মানুষের কল্যাণে জ্ঞান অর্জন করবে।"
+    },
+    {
+      "ch": "Y",
+      "main": "Yaqeen (দৃঢ় বিশ্বাস)",
+      "words": "Yaqeen (দৃঢ় বিশ্বাস), Yusuf (নবী ইউসুফ আ.), Youth (যৌবন), Yellow (হলুদ), Yard (উঠান), Year (বছর)",
+      "rhyme": "Spend your Youth in good deeds and Yaqeen",
+      "ico": "✨",
+      "img": "",
+      "col": "#d97706",
+      "details": "[amber]**✨ Y-তে Yaqeen ও Youth:**[/amber]\n১. **Yaqeen (ইয়াকীন):** আল্লাহর সাহায্যের ওপর পূর্ণ ও দৃঢ় বিশ্বাস রাখা।\n২. **Youth (যৌবন):** যৌবনকাল ইবাদত ও ভালো কাজে ব্যয় করা অত্যন্ত ফজিলতপূর্ণ।"
+    },
+    {
+      "ch": "Z",
+      "main": "Zakat (যাকাত)",
+      "words": "Zakat (যাকাত), Zamzam (যমযম পানি), Zikr (জিকির), Zaitun (যায়তুন), Zebra (জেব্রা), Zero (শূন্য)",
+      "rhyme": "Zakat purifies wealth and Zamzam is blessed water",
+      "ico": "🪙",
+      "img": "",
+      "col": "#065f46",
+      "details": "[green]**🪙 Z-তে Zakat, Zamzam ও Zikr:**[/green]\n১. **Zakat (যাকাত):** ইসলামের পাঁচ স্তম্ভের একটি, যা ধনীদের সম্পদ পবিত্র করে।\n২. **Zamzam (যমযম):** মক্কার পবিত্র ও বরকতময় কূপের পানি।\n৩. **Zikr (জিকির):** সবসময় সুবহানাল্লাহ, আলহামদুলিল্লাহ ও আল্লাহু আকবার পড়া।"
+    }
+  ]
+}
